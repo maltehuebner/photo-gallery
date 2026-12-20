@@ -7,18 +7,18 @@
         "php": ">=8.4",
         "ext-ctype": "*",
         "ext-iconv": "*",
-        "liip/imagine-bundle": "^2.17",
-        "symfony/apache-pack": "*",
-        "symfony/asset-mapper": "8.0.*",
-        "symfony/console": "8.0.*",
-        "symfony/dotenv": "8.0.*",
-        "symfony/flex": "^2",
-        "symfony/framework-bundle": "8.0.*",
-        "symfony/runtime": "8.0.*",
-        "symfony/twig-bundle": "8.0.*",
-        "symfony/yaml": "8.0.*",
-        "twig/extra-bundle": "^2.12|^3.0",
-        "twig/twig": "^2.12|^3.0"
+        "liip/imagine-bundle": "^2.19",
+        "symfony/apache-pack": ">=1.0.1",
+        "symfony/asset-mapper": "8.2.*",
+        "symfony/console": "8.2.*",
+        "symfony/dotenv": "8.2.*",
+        "symfony/flex": "^2.12",
+        "symfony/framework-bundle": "8.2.*",
+        "symfony/runtime": "8.2.*",
+        "symfony/twig-bundle": "8.2.*",
+        "symfony/yaml": "8.2.*",
+        "twig/extra-bundle": "^2.12|^3.32",
+        "twig/twig": "^2.12|^3.32"
     },
     "config": {
         "allow-plugins": {
@@ -70,7 +70,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.0.*"
+            "require": "8.2.*"
         }
     }
 }
